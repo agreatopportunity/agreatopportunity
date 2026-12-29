@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="BuRtRoNiMu$ - AI Engineer, Blockchain Developer, Entrepreneur" />
+  <img src="./assets/hero.svg" width="100%" alt="Burton Cummings - AI Engineer, Blockchain Developer, Entrepreneur" />
 </p>
 
 <!-- Profile Badges -->
