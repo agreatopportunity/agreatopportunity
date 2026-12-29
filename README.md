@@ -243,8 +243,8 @@ BASED         Network Effect
 ## 🏆 Achievements
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Repos-35+-blue?style=for-the-badge&logo=github" alt="35+ repos" />
-  <img src="https://img.shields.io/badge/Commits-675+-green?style=for-the-badge&logo=git" alt="675+ commits" />
+  <img src="https://img.shields.io/badge/Repos-100+-blue?style=for-the-badge&logo=github" alt="100+ repos, public and private" />
+  <img src="https://img.shields.io/badge/Commits-1.6K+-green?style=for-the-badge&logo=git" alt="1.6K+ commits" />
   <img src="https://img.shields.io/badge/Since-2018-orange?style=for-the-badge&logo=github" alt="On GitHub since 2018" />
   <img src="https://img.shields.io/badge/Grade-A+-brightgreen?style=for-the-badge" alt="Grade A+" />
 </p>
