@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Burton Cummings - AI Engineer, Blockchain Developer, Entrepreneur" />
+  <img src="./assets/hero.svg" width="100%" alt="BuRtRoNiMu$ - AI Engineer, Blockchain Developer, Entrepreneur" />
 </p>
 
 <!-- Profile Badges -->
@@ -21,7 +21,9 @@
 
 > *"The best way to get everything in life you want is to help enough others get what they want!"*
 
-I build AI systems that run on hardware I own: voice assistants, multi-agent systems, and full business apps, all powered by local models. I also build TRU, a blockchain written from scratch in C++.
+I build AI systems that run on hardware I own: voice assistants, multi-agent systems, and full business apps, all powered by local models. I also build TRU, a blockchain written from scratch in C++. 
+
+**Burton Cummings** · [Portfolio](https://agreatopportunity.github.io/)
 
 ```python
 class BuRtRoNiMu:
@@ -259,8 +261,11 @@ Winternitz One-Time Signatures (WOTS) for post-quantum security, designed to pro
   <a href="https://tokenizedrealutility.com">
     <img src="https://img.shields.io/badge/TRU%20Website-161F2C?style=for-the-badge" alt="TRU Website" />
   </a>
+    <a href="https://agreatopportunity.github.io/">
+    <img src="https://img.shields.io/badge/Burton%20Cummings-161F2C?style=for-the-badge" alt="Burton Cummings website" />
+  </a>
   <!-- Put your real address below, then move this block outside the comment
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:agreatopportunity@gmail.com">
     <img src="https://img.shields.io/badge/Email-161F2C?style=for-the-badge&logo=gmail&logoColor=FF7A1A" alt="Email" />
   </a>
   -->
