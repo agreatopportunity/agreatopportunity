@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="BuRtRoNiMu$ - AI Engineer, Blockchain Developer, Entrepreneur" />
+  <img src="./assets/hero.svg" width="100%" alt="Burton Cummings - AI Engineer, Blockchain Developer, Entrepreneur" />
 </p>
 
 <!-- Profile Badges -->
@@ -26,7 +26,7 @@ I build AI systems that run on hardware I own: voice assistants, multi-agent sys
 **Burton Cummings** · [Portfolio](https://agreatopportunity.github.io/)
 
 ```python
-class BuRtRoNiMu:
+class BuRtRoNiMu$:
     def __init__(self):
         self.name = "Burton Cummings"
         self.role = "AI Engineer & Blockchain Developer"
