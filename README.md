@@ -270,6 +270,9 @@ Winternitz One-Time Signatures (WOTS) for post-quantum security, designed to pro
   <a href="https://dev.to/burton_cummings">
     <img src="https://img.shields.io/badge/Dev.to-161F2C?style=for-the-badge&logo=devdotto&logoColor=FF7A1A" alt="Burton Cummings on Dev.to" />
   </a>
+  <a href="https://huggingface.co/Burtron">
+    <img src="https://img.shields.io/badge/Dev.to-161F2C?style=for-the-badge&logo=devdotto&logoColor=FF7A1A" alt="Burton Cummings on Huggingface" />
+  </a>    
   <!-- Put your real address below, then move this block outside the comment
   <a href="mailto:agreatopportunity@gmail.com">
     <img src="https://img.shields.io/badge/Email-161F2C?style=for-the-badge&logo=gmail&logoColor=FF7A1A" alt="Email" />
